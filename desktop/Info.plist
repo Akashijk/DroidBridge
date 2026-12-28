@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>DroidBridge</string>
+    <key>CFBundleDisplayName</key><string>DroidBridge</string>
+    <key>CFBundleIdentifier</key><string>com.droidbridge.desktop</string>
+    <key>CFBundleVersion</key><string>139</string>
+    <key>CFBundleShortVersionString</key><string>1.0.0</string>
+    <key>CFBundleExecutable</key><string>DroidBridge</string>
+    <key>CFBundleIconFile</key><string>DroidBridge</string>
+    <key>CFBundleIconName</key><string>DroidBridge</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>LSMinimumSystemVersion</key><string>12.0</string>
+    <key>LSRequiresNativeExecution</key><true/>
+    <key>LSArchitecturePriority</key><array><string>arm64</string><string>x86_64</string></array>
+    <key>CFBundleURLTypes</key>
+    <array><dict><key>CFBundleURLName</key><string>com.droidbridge.desktop.finder-request</string><key>CFBundleURLSchemes</key><array><string>droidbridge-finder-request</string></array></dict></array>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSAppTransportSecurity</key>
+    <dict><key>NSAllowsLocalNetworking</key><true/></dict>
+    <key>NSDocumentsFolderUsageDescription</key><string>Browse and copy files you select in Documents.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>Browse and copy files you select in Downloads.</string>
+    <key>NSRemovableVolumesUsageDescription</key><string>Browse and copy files you select on removable volumes.</string>
+</dict>
+</plist>
